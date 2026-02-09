@@ -54,6 +54,8 @@ Si te interesa mi perfil o quieres colaborar en algún proyecto, no dudes en con
 
 ---
 
+### 🔥 Mi Racha de Código
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ignacio-learning&show_icons=true&theme=flat&hide_border=true&locale=es" alt="Estadísticas de Ignacio" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ignacio-learning&theme=tokyonight&hide_border=true" alt="Ignacio's GitHub Streak" />
 </p>

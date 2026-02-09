@@ -49,8 +49,8 @@ Estructuración de una API RESTful siguiendo el patrón de diseño por capas.
 
 Si te interesa mi perfil o quieres colaborar en algún proyecto, no dudes en contactarme:
 
-- 💼 **LinkedIn:** [Tu Nombre / Enlace a tu Perfil](https://linkedin.com/in/ignaciogp3008/)
-- 📧 **Email:** [tu-correo@ejemplo.com](mailto:ignacio.e.guerrero@gmail.com)
+- 💼 **LinkedIn:** [Ignacio Enrique Guerrero Perez](https://linkedin.com/in/ignaciogp3008/)
+- 📧 **Email:** [ignacio.e.guerrero@gmail.com](mailto:ignacio.e.guerrero@gmail.com)
 
 ---
 
